@@ -20,7 +20,7 @@ Vendor, date and invoice number are best-effort and unmeasured. Line items are n
 
 ## Status
 
-The hosted Apify actor is **unlisted** at the moment, so it cannot be run from the Apify Store. To ask about using it, see https://shivxlab.com.
+The hosted actor is on the Apify Store: https://apify.com/determined_alghoza_2aj/receipt-invoice-ocr
 
-- When it was listed, pricing was pay per page, $0.004; pages that fail were not charged.
+- Pricing: pay per page, $0.004; pages that fail are not charged.
 - OCR runs locally (RapidOCR/ONNX); no third-party AI API sees your files.
